@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+limbus_status.txt
+limbus_cmd.txt
+limbus_stop.flag
+victory_best.png
